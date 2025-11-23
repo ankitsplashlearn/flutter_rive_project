@@ -1,0 +1,21 @@
+-- The C compiler identification is Clang 17.0.2
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /Users/ankitmaurya/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- rive_native: CMake is running on a non-Windows host.
+-- rive_native: Detected '/.android/plugins_build_output/rive_native'. Inferred app root: /Users/ankitmaurya/AndroidStudioProjects/flutter_rive_project
+-- rive_native setup output: [rive_native]   Starting Rive Native Setup...
+
+[rive_native]   Building rive_native with assumed project root in:
+[rive_native]   /Users/ankitmaurya/AndroidStudioProjects/flutter_rive_project/
+
+[rive_native]   Using package:rive_native from /Users/ankitmaurya/.pub-cache/hosted/pub.dev/rive_native-0.0.12
+[rive_native]   Found Flutter app root at: /Users/ankitmaurya/AndroidStudioProjects/flutter_rive_project
+[rive_native]   rive_native libraries already present for android. Not building/downloading libraries.
+[rive_native]   
+[rive_native]   To force a rebuild/download, run with `--clean`
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /Users/ankitmaurya/.pub-cache/hosted/pub.dev/rive_native-0.0.12/android/.cxx/Debug/5a5j3t92/armeabi-v7a
